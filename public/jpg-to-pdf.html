@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Images to PDF</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="card">
+      <h1>Images (JPG/PNG) to PDF</h1>
+      <p>Upload one or more images. Each image becomes a page in the resulting PDF.</p>
+
+      <form action="/jpg-to-pdf" method="post" enctype="multipart/form-data">
+        <label for="images">Select images</label>
+        <input
+          type="file"
+          id="images"
+          name="images"
+          multiple
+          accept="image/jpeg,image/jpg,image/png"
+          required
+        />
+
+        <button type="submit">Create PDF</button>
+      </form>
+
+      <p class="small">The output file will download as <strong>images.pdf</strong>.</p>
+      <p class="small"><a href="/">⬅ Back to all tools</a></p>
+    </div>
+  </div>
+</body>
+</html>

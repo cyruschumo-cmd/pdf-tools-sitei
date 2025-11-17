@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Merge PDFs</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="card">
+      <h1>Merge PDF files</h1>
+      <p>Select two or more PDF files. They will be merged in order and downloaded as one file.</p>
+
+      <form action="/merge" method="post" enctype="multipart/form-data">
+        <label for="pdfs">Upload PDF files</label>
+        <input type="file" id="pdfs" name="pdfs" multiple accept="application/pdf" required />
+
+        <button type="submit">Merge PDFs</button>
+      </form>
+
+      <p class="small">After upload, your browser will download <strong>merged.pdf</strong>.</p>
+      <p class="small"><a href="/">⬅ Back to all tools</a></p>
+    </div>
+  </div>
+</body>
+</html>

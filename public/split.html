@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Split PDF</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="card">
+      <h1>Split PDF by pages</h1>
+      <p>Upload a PDF and choose which pages to keep. Example: <code>1-3,5,7-8</code></p>
+
+      <form action="/split" method="post" enctype="multipart/form-data">
+        <label for="pdf">PDF file</label>
+        <input type="file" id="pdf" name="pdf" accept="application/pdf" required />
+
+        <label for="pages">Page ranges</label>
+        <input type="text" id="pages" name="pages" placeholder="e.g. 1-3,5,7-8" required />
+
+        <button type="submit">Split PDF</button>
+      </form>
+
+      <p class="small">Result will download as <strong>split.pdf</strong> containing only selected pages.</p>
+      <p class="small"><a href="/">⬅ Back to all tools</a></p>
+    </div>
+  </div>
+</body>
+</html>
